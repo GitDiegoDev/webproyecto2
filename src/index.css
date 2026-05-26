@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dental-blue: #0ea5e9;
+  --color-dental-dark: #0c4a6e;
+
+  --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  font-family: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Custom Utilities if needed */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
